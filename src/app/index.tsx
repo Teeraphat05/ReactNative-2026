@@ -75,9 +75,16 @@ export default function Index() {
             <Text style={styles.linkText}>Travel</Text>
           </Pressable>
         </Link>
-        <Link href="/resort" style={styles.link}>
-  <Text style={styles.linkText}>Resort</Text>
-</Link>
+        <Link href={"/resort" as any} asChild>
+          <Pressable style={styles.link}>
+            <Text style={styles.linkText}>Resort</Text>
+          </Pressable>
+        </Link>
+        <Link href={"/health" as any} asChild>
+          <Pressable style={styles.link}>
+            <Text style={styles.linkText}>Health</Text>
+          </Pressable>
+        </Link>
       </View>
     </View>
   );
